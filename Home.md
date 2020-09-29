@@ -13,3 +13,10 @@
 * Part 2: https://youtu.be/Ept84Q7FK34
 
 # SECTION 2: Demonstration of Application working
+* Check README.md file
+
+# SECTION 3: Discussion of anything NOT working
+* This application is working completely end to end.
+
+# SECTION 4, 5 & 6:
+* Described in video. 
