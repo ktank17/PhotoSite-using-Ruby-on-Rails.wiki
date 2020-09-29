@@ -8,4 +8,6 @@
 ## Purpose: 
 * The aim of this project is to create a photo sharing Web Application and database for photo site using SQLite and Ruby on Rails and deploy it onto AWS EC2.
 
-## YouTube Video Link: https://youtu.be/E1okfNVTYc0 
+## YouTube Video Link: 
+* Part 1: https://youtu.be/E1okfNVTYc0 
+* Part 2: 
