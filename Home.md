@@ -1,6 +1,6 @@
 # Welcome to the PhotoSite-using-Ruby-on-Rails wiki!
 
-# SECTION 1: Intro and Purpose:
+# SECTION 1: Intro and Purpose
 
 ## Introduction:
 * Photo Site is used to give information about the user like First name, Last name and provides the picture and comments for each user. This project uses the modules for migrating the database using SQLite and Controllers for Web Application in Ruby on Rails. And then its is deployed into AWS EC2.
@@ -10,4 +10,6 @@
 
 ## YouTube Video Link: 
 * Part 1: https://youtu.be/E1okfNVTYc0 
-* Part 2: 
+* Part 2: https://youtu.be/Ept84Q7FK34
+
+# SECTION 2: Demonstration of Application working
